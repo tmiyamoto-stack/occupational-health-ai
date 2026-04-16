@@ -1,0 +1,14 @@
+# Local environment
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+
+# Private planning files kept outside the public repository scope
+BUSINESS_PLAN.md
+account_profiles.md
+ai_healthcare_business_readme.docx
